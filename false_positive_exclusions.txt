@@ -14,9 +14,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 LinkedIn
 Linktree
-LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -41,5 +42,6 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+threads
+xHamster
