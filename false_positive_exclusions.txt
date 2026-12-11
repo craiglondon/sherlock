@@ -18,6 +18,7 @@ Instapaper
 LinkedIn
 Linktree
 LushStories
+Memrise
 Minecraft
 ObservableHQ
 Odysee
@@ -32,7 +33,6 @@ SlideShare
 Spotify
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
