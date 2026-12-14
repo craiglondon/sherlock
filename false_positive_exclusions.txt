@@ -3,7 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -19,9 +19,9 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
+Outgress
 PCGamer
 Rarible
 Realmeye
@@ -31,9 +31,11 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -45,4 +47,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
