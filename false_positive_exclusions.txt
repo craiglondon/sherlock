@@ -3,15 +3,18 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codecademy
 Codolio
 Cracked Forum
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+Gumroad
 Hashnode
 Hubski
 Instapaper
@@ -20,6 +23,7 @@ LinkedIn
 Linktree
 LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -45,4 +49,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
