@@ -4,9 +4,9 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 Cracked Forum
 DMOJ
@@ -25,7 +25,6 @@ Memrise
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -49,3 +48,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
